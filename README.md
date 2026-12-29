@@ -16,16 +16,12 @@
 | --- | --- |
 | [AI Test Harness](https://github.com/beccawillss/ai-test-harness) | Reusable evaluation taxonomy, suites, fingerprints, grouped evidence, and qualified comparisons |
 | [Agent Observatory](https://github.com/beccawillss/agent-observatory) | Decision timelines, independent evidence checks, investigations, governance, and portable replay files |
+| [Agent Office](https://github.com/beccawillss/agent-office) | Project planning, checkpoint history, specialist reviews, and local-first handovers |
+| [Airband](https://github.com/beccawillss/airband-radio) | A private UK aviation frequency directory with live map layers and cross-device notebooks |
 | [The AI Quality Lab](https://github.com/beccawillss/the-ai-quality-lab) | Practical learning and research on quality in intelligent systems |
 | [The Workflow Edit](https://github.com/beccawillss/the-workflow-edit-website) | AI-assisted guidance, fictional enquiry demos, setup planning, and accessible web experiences |
 | [Ecommerce Sales Agent](https://github.com/beccawillss/ecommerce-sales-agent) | Grounded conversational commerce with strict tool contracts and deterministic pricing |
 | [Drone Compliance RAG](https://github.com/beccawillss/drone-compliance-rag) | Retrieval-grounded compliance assistance for aviation documentation |
-
-## Recent experiments
-
-- [Airband](https://github.com/beccawillss/airband-radio): a private UK aviation frequency directory with live map layers and cross-device notebooks
-- [Agent Office](https://github.com/beccawillss/agent-office): project planning, checkpoint history, specialist reviews, and local-first handovers
-- [Issue Triage Agent](https://github.com/beccawillss/issue-triage-agent): exploratory agent work for classifying and routing repository issues
 
 ## Tools and interests
 
